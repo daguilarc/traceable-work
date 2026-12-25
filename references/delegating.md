@@ -14,9 +14,10 @@
 - **Reading delegate work.** Read a delegate's concise return and its evidence file, and verify its work by opening
   the tree. A producer's own green run proves only that the tree builds and nothing covered broke; its comments, docs
   and figures go to a context that did not produce them.
-- **Saved reports.** Save every delegate's report and evidence with the change it belongs to, and give the owner the
-  path. Keep them in a gitignored folder by default. Before committing any of them to a public repo, check them for
-  personal data and secrets, home folder paths in command output included, and redact what you find.
+- **Saved reports.** Save every delegate's report and evidence, and give the owner the path. Before a push, move any
+  scratch that needs to be preserved, reports and evidence included, into the repo's gitignored `archive/`, in a folder
+  named for the change. Before committing any of it to a public repo, check it for personal data and secrets, home folder
+  paths in command output included, and redact what you find.
 - **Liveness and shared trees.** Check a silent delegate's liveness through the dispatch mechanism before
   re-dispatching. If two delegates write one tree, keep one result, re-run the other's controls against it, and check
   the merged diff for anything doubled or half-applied.
