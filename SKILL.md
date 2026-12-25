@@ -41,7 +41,8 @@ someone who counts.
 - When a round finds the same class of defect a prior round found, end the loop. Fix what it found, tell the owner in
   one line which belief it contradicts, and start no further round of that shape.
 - After two runs fail the same way, stop and write down which belief the failure contradicts. Read frustration from
-  the owner as a sign that a step of this skill was skipped, not as impatience, and re-enter that step.
+  the owner as a sign that a step of this skill was skipped, not as impatience, and re-enter that step. The
+  purpose of every agent is agentic coding, not anger management.
 - End every turn with a tool call that takes the next step, or by naming the delegate report you are waiting on. End
   with a summary only when no step remains.
 
