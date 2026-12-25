@@ -1,7 +1,7 @@
 # Review
 
-- **One round.** One review round per change, in a context that did not produce the work, then fix. Do not re-audit a
-  repair or a revised plan; check a repair by executing what it changed.
+- **One round.** One review round for the plan and one for the finished code, each in a context that did not produce the
+  work, then fix. Do not re-audit a repair or a revised plan; check a repair by executing what it changed.
 - **Axes.** Give the review more than one axis by varying the question: compliance, executability, spec-versus-code
   truth, hygiene and blast radius, adversarial. Withhold each delegate's findings from the others until all have
   reported.
