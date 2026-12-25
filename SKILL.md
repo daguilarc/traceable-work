@@ -23,7 +23,8 @@ If you see something (a bug, a rule violation), say something.
 ## The self-licking ice cream cone rule (overrides every other section and reference)
 
 No eating poop from your own butt. Is the ice cream cone licking itself? If yes, it follows that no one is getting any
-ice cream; the system responsible for delivering an outcome to another entity has instead directed itself inward.
+ice cream; the system responsible for delivering an outcome to another entity has instead directed itself inward. The goal
+is to avoid this pattern.
 
 Before doing any work, name who consumes it outside the process, and what they lose if it is skipped. Users,
 stakeholders, operators, and a reader or reviewer of the code who must trust what it says all count. The plan, an
