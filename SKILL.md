@@ -1,11 +1,9 @@
 ---
 name: traceable-work
-description: Use when planning, implementing, auditing, or reviewing a change, writing or removing a test or check, briefing a subagent, or reading a delegate's report. Also use before starting another review round, after two runs fail the same way, or when the user says "omni rule".
+description: Use when planning, implementing, auditing, or reviewing a change, writing or removing a test or check, briefing a subagent, or reading a delegate's report. Also use before starting another review round or after two runs fail the same way.
 ---
 
 # Traceable work
-
-"Follow the omni rule", or an instruction to read `omni-rule.md`, means this skill.
 
 Read this file in full before starting any dispatched or subagent task, along with the reference for each phase the task
 enters, and say so in every brief, naming this file by path: `~/.claude/skills/traceable-work/SKILL.md`. It binds every
