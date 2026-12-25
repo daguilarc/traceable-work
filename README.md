@@ -4,6 +4,8 @@ If you are like me and mediocre at writing code, AI agents are a godsend: you fi
 
 An AI agent using this skill will try to make a coherent plan to execute your commands rather than tossing bits of code together ad hoc, review for redundancies, and try to make it all legible to you. Of equal importance, it will avoid tripping itself up in an endless loop of testing and re-testing its output, which tends to degrade execution and accelerate so-called "context collapse," a polite way of describing how Large Language Models can go insane if you don't refresh them regularly. The latter is an issue that many friends and acquaintances of far greater coding abilities than mine have reported running into with the Opus model series in particular, so I am hopeful that this would be helpful even if you are less of a "noob" or even a "l33t" coder.
 
+One word of caution: the actual language in the skill document is, of course, AI slop. This is not an oversight, but rather the result of months of iterative back-and-forth rewrites with successive Opus models to narrow down my own articulations into actionable chunks that Opus itself would parse. This is why it has an awkward or stilted style I call "Claude-ese" but I feel this has reduced the prevalence of misunderstandings between myself and the agents in following my stated rules. I cannot conclude whether less awkward, 100% human writing would be better or worse for what this skill is trying to accomplish, and for the same reason, I would not discourage anyone from departing from this framework in their own style.
+
 ## Install
 
 ```bash
