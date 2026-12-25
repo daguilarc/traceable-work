@@ -31,6 +31,6 @@ domain concept without obscuring data flow.
 - When a loop mutates external state, accumulate first, then apply the mutations once.
 - Defend only against failures you have traced as possible, and remove branches guarding impossible cases. A function
   reading an external source (file, export, workbook, API, user input) may defend against malformed input; code
-  downstream of that boundary may not.
+  downstream of that boundary may not. Almost by definition, you cannot know every possible input from external sources.
 - At every handoff between transformations, confirm the type, the state and the data-structure assumptions the next
   step depends on.
