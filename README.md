@@ -6,6 +6,8 @@ An AI agent using this skill will try to make a coherent plan to execute your co
 
 One word of caution: the actual language in the skill document is, of course, AI slop. This is not an oversight, but rather the result of months of iterative back-and-forth rewrites with successive Opus models to narrow down my own articulations into actionable chunks that Opus itself would parse. Inevitably, it has an awkward or stilted style I call "Claude-ese" but I feel this has reduced the prevalence of misunderstandings between myself and the agents in following my stated rules. I cannot conclude whether less awkward, 100% human writing would be better or worse for what this skill is trying to accomplish, and for the same reason, I would not discourage anyone from departing from this framework in their own style. Robots seem to understand each other better than their human operators, which I suppose is the whole reason I had to bother with this in the first place.
 
+[Case study](CASE-STUDY.md)
+
 ## Install
 
 ```bash
