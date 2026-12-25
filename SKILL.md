@@ -28,8 +28,8 @@ poop from your own butt.
 
 Before doing any work, name who consumes it outside the process, and what they lose if it is skipped. Users,
 stakeholders, operators, and a reader or reviewer of the code who must trust what it says all count. The plan, an
-audit, a reviewer, the coordinator, a test or a finding do not: an executor or auditor only carries work to someone
-who counts.
+audit, a reviewer, the coordinator, a test or a finding do not: an executor or auditor agent only carries work to
+someone who counts.
 
 - Do not plan, build, audit, review, report or ask about anything whose only consumer is the process. This holds
   whichever section below would otherwise call for it.
