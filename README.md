@@ -6,7 +6,13 @@ An AI agent using this skill will try to make a coherent plan to execute your co
 
 One word of caution: the actual language in the skill document is, of course, AI slop. This is not an oversight, but rather the result of months of iterative back-and-forth rewrites with successive Opus models to narrow down my own articulations into actionable chunks that Opus itself would parse. Inevitably, it has an awkward or stilted style I call "Claude-ese" but I feel this has reduced the prevalence of misunderstandings between myself and the agents in following my stated rules. I cannot conclude whether less awkward, 100% human writing would be better or worse for what this skill is trying to accomplish, and for the same reason, I would not discourage anyone from departing from this framework in their own style. Robots seem to understand each other better than their human operators, which I suppose is the whole reason I had to bother with this in the first place.
 
-[Case study](CASE-STUDY.md)
+## Case study: 130,000 words for 32 lines of code
+
+In September 2026, AI agents repaired a buffer bug in the delay effect of my synthesizer. The bug was real, and the fix added 32 lines of code. The agents also produced 64 documents, about 130,000 words, including six rounds of attacking and rewriting the tests for one feature.
+
+In December I played the instrument and found two knobs on the same page that made no audible difference. That bug was already there in September. The reviews had asked whether the tests could be fooled, not whether the knobs worked for the person turning them.
+
+This skill requires every check to name someone outside the process who would be affected if it were skipped. A fresh review of the plan, and another of the finished code, are both normal. Re-auditing the repairs, or running another round that finds the same kind of problem, is not.
 
 ## Install
 
